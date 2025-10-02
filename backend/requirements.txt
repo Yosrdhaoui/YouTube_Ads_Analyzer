@@ -1,0 +1,13 @@
+flask
+flask-cors
+requests
+beautifulsoup4
+vaderSentiment
+scikit-learn
+google-api-python-client
+top2vec
+sentence_transformers
+torch
+transformers
+numpy
+pandas

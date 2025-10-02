@@ -1,0 +1,70 @@
+.welcome-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; /* Centering vertically */
+    background-image: url('/public/images/image1.png'); /* Chemin vers votre image */
+    background-size: cover; 
+    background-position: center; /* Centrer l'image */
+    background-repeat: no-repeat; /* Eviter la répétition de l'image */
+    /* background-color: rgba(157, 157, 157, 0.4);  */
+  }
+  
+  .input-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Space between the input and the button */
+  }
+  
+  .input-field {
+    width: 300px; /* Width of the input field */
+  }
+  
+  .upload-button {
+    padding: 10px 20px;
+    background-color: #107082; /* Button color */
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .upload-button:disabled {
+    background-color: #ccc; /* Disabled button color */
+    cursor: not-allowed;
+  }
+  
+  .upload-button:hover:not(:disabled) {
+    background-color: #daa126; /* Darker button on hover */
+  }
+  
+  .app-title {
+    font-family: 'Poppins', sans-serif; /* Importez la police Google Fonts dans le <head> */
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    /* background: linear-gradient(90deg, #FF512F, #F09819);  */
+    /* -webkit-background-clip: text; */
+    /* -webkit-text-fill-color: transparent; Texte en dégradé */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4); /* Ombre */
+    margin: 0;
+    padding-bottom: 100px;
+    color: #381a71;
+
+  }
+  
+  .app-subtitle {
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: #266f7f;
+    text-align: center;
+    margin-top: -10px;
+  }
+  
